@@ -25,14 +25,14 @@ function dragover(event) {
 }
 
 function dragenter(e) {
-  e.target.classList.add("hovered");
+  e.currentTarget.classList.add("hovered");
 }
 
 function dragleave(e) {
-  e.target.classList.remove("hovered");
+  e.currentTarget.classList.remove("hovered");
 }
 
 function dragdrop(e) {
-  e.target.classList.remove("hovered");
-  e.target.append(item);
+  e.currentTarget.classList.remove("hovered");
+  e.currentTarget.append(item);
 }

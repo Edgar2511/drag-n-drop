@@ -1,21 +1,9 @@
 {
   "name": "marathon-urok-2",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.html",
+  "description": "Drag & Drop: early vanilla JavaScript learning project (2023). Static page, no build step.",
+  "private": true,
   "scripts": {
-    "start": "parcel index.html --open",
-    "build": "parcel build index.html"
-  },
-  "dependencies": {
-    "parcel-bundler": "^1.6.1"
-  },
-  "devDependencies": {
-    "@babel/core": "7.2.0",
-    "typescript": "4.4.4"
-  },
-  "resolutions": {
-    "@babel/preset-env": "7.13.8"
-  },
-  "keywords": []
+    "start": "npx serve ."
+  }
 }
